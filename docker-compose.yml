@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  betterAuthDb:
+    image: postgres:16
+    container_name: betterAuthDb
+    environment:
+      POSTGRES_USER: authuser
+      POSTGRES_PASSWORD: authpassword
+      POSTGRES_DB: betterauth
+    ports:
+      - "5432:5432"
