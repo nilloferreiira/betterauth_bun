@@ -1,6 +1,6 @@
 # Bun Auth - Estudo de Autenticação com Bun, Elysia e Better Auth
 
-Este projeto foi criado para estudar autenticação utilizando o pacote [better-auth](https://github.com/better-auth/better-auth), além de explorar o runtime Bun e o framework Elysia. É meu primeiro contato com Bun e Elysia, e a ideia principal foi aprender sobre autenticação moderna em aplicações web.
+Este projeto foi criado para estudar autenticação utilizando o pacote [better-auth](https://github.com/better-auth/better-auth), além de explorar o runtime Bun e o framework Elysia. É meu primeiro contato com Bun e Elysia, e a ideia principal foi aprender sobre autenticação usando a lub Better Auth.
 
 ## Tecnologias Utilizadas
 
